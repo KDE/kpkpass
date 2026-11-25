@@ -21,6 +21,8 @@ class KPKPASS_EXPORT BoardingPass : public Pass
     Q_OBJECT
     Q_PROPERTY(TransitType transitType READ transitType CONSTANT)
 public:
+    /*!
+     */
     enum TransitType {
         Air,
         Boat,
@@ -30,9 +32,15 @@ public:
     };
     Q_ENUM(TransitType)
 
+    /*!
+     */
     explicit BoardingPass(QObject *parent = nullptr);
+    /*!
+     */
     ~BoardingPass() override;
 
+    /*!
+     */
     [[nodiscard]] TransitType transitType() const;
 };
 

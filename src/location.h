@@ -33,7 +33,11 @@ class KPKPASS_EXPORT Location
     Q_PROPERTY(double longitude READ longitude CONSTANT)
     Q_PROPERTY(QString relevantText READ relevantText CONSTANT)
 public:
+    /*!
+     */
     Location();
+    /*!
+     */
     ~Location();
 
     /*! Altitude in meters, NaN if not set. */

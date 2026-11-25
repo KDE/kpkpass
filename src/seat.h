@@ -44,23 +44,55 @@ class KPKPASS_EXPORT Seat
     Q_PROPERTY(QString seatSection READ seatSection)
 
 public:
+    /*!
+     */
     explicit Seat();
+    /*!
+     */
     Seat(const Seat &);
+    /*!
+     */
     Seat(Seat &&) noexcept;
+    /*!
+     */
     ~Seat();
+    /*!
+     */
     Seat &operator=(const Seat &);
+    /*!
+     */
     Seat &operator=(Seat &&) noexcept;
 
+    /*!
+     */
     [[nodiscard]] bool hasSeatAisle() const;
+    /*!
+     */
     [[nodiscard]] bool hasSeatLevel() const;
+    /*!
+     */
     [[nodiscard]] bool hasSeatNumber() const;
+    /*!
+     */
     [[nodiscard]] bool hasSeatRow() const;
+    /*!
+     */
     [[nodiscard]] bool hasSeatSection() const;
 
+    /*!
+     */
     [[nodiscard]] QString seatAisle() const;
+    /*!
+     */
     [[nodiscard]] QString seatLevel() const;
+    /*!
+     */
     [[nodiscard]] QString seatNumber() const;
+    /*!
+     */
     [[nodiscard]] QString seatRow() const;
+    /*!
+     */
     [[nodiscard]] QString seatSection() const;
 
     /*! Format seat information in the usual airplane seat format. */

@@ -36,6 +36,8 @@ class KPKPASS_EXPORT Barcode
     Q_PROPERTY(QString messageEncoding READ messageEncoding CONSTANT)
 
 public:
+    /*!
+     */
     enum Format {
         Invalid,
         QR,
@@ -49,7 +51,11 @@ public:
     };
     Q_ENUM(Format)
 
+    /*!
+     */
     Barcode();
+    /*!
+     */
     ~Barcode();
 
     /*! A human readable version of the barcode data. */

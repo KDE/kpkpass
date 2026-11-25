@@ -43,10 +43,20 @@ class KPKPASS_EXPORT Field
     Q_PROPERTY(bool isRichText READ isRichText CONSTANT)
 
 public:
+    /*!
+     */
     Field();
+    /*!
+     */
     Field(const Field &);
+    /*!
+     */
     Field(Field &&);
+    /*!
+     */
     ~Field();
+    /*!
+     */
     Field &operator=(const Field &);
 
     /*! Field key, unique in the pass but not meant for display. */

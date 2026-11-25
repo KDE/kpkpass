@@ -90,6 +90,8 @@ class KPKPASS_EXPORT Pass : public QObject
     Q_PROPERTY(QJsonObject semanticTags READ semanticTags CONSTANT)
 
 public:
+    /*!
+     */
     ~Pass() override;
 
     /*! Type of the pass. */
@@ -101,16 +103,30 @@ public:
         StoreCard
     };
     Q_ENUM(Type)
+    /*!
+     */
     [[nodiscard]] Type type() const;
 
     // standard keys
+    /*!
+     */
     [[nodiscard]] QString description() const;
+    /*!
+     */
     [[nodiscard]] QString organizationName() const;
+    /*!
+     */
     [[nodiscard]] QString passTypeIdentifier() const;
+    /*!
+     */
     [[nodiscard]] QString serialNumber() const;
 
     // expiration keys
+    /*!
+     */
     [[nodiscard]] QDateTime expirationDate() const;
+    /*!
+     */
     [[nodiscard]] bool isVoided() const;
 
     // relevance keys
@@ -118,21 +134,41 @@ public:
     [[nodiscard]] QList<Location> locations() const;
     /*! Distance in meters to any of the pass locations before this pass becomes relevant. */
     [[nodiscard]] int maximumDistance() const;
+    /*!
+     */
     [[nodiscard]] QDateTime relevantDate() const;
 
     // visual appearance keys
     /*! Returns all barcodes defined in the pass. */
     [[nodiscard]] bool hasBarcode() const;
+    /*!
+     */
     [[nodiscard]] QList<Barcode> barcodes() const;
 
+    /*!
+     */
     [[nodiscard]] bool hasBackgroundColor() const;
+    /*!
+     */
     [[nodiscard]] bool hasForegroundColor() const;
+    /*!
+     */
     [[nodiscard]] bool hasLabelColor() const;
 
+    /*!
+     */
     [[nodiscard]] QColor backgroundColor() const;
+    /*!
+     */
     [[nodiscard]] QColor foregroundColor() const;
+    /*!
+     */
     [[nodiscard]] QString groupingIdentifier() const;
+    /*!
+     */
     [[nodiscard]] QColor labelColor() const;
+    /*!
+     */
     [[nodiscard]] QString logoText() const;
 
     /*! Returns true if an image asset with the given base name exists.
@@ -140,14 +176,32 @@ public:
      *  \since 5.20.41
      */
     [[nodiscard]] bool hasImage(const QString &baseName) const;
+    /*!
+     */
     [[nodiscard]] bool hasIcon() const;
+    /*!
+     */
     [[nodiscard]] bool hasLogo() const;
+    /*!
+     */
     [[nodiscard]] bool hasPrimaryLogo() const;
+    /*!
+     */
     [[nodiscard]] bool hasSecondaryLogo() const;
+    /*!
+     */
     [[nodiscard]] bool hasStrip() const;
+    /*!
+     */
     [[nodiscard]] bool hasBackground() const;
+    /*!
+     */
     [[nodiscard]] bool hasArtwork() const;
+    /*!
+     */
     [[nodiscard]] bool hasFooter() const;
+    /*!
+     */
     [[nodiscard]] bool hasThumbnail() const;
 
     /*! Returns an image asset of this pass.
@@ -186,7 +240,11 @@ public:
     [[nodiscard]] QStringList preferredStyleSchemes() const;
 
     // web service keys
+    /*!
+     */
     [[nodiscard]] QString authenticationToken() const;
+    /*!
+     */
     [[nodiscard]] QUrl webServiceUrl() const;
     /*! Pass update URL.
      * \sa https://developer.apple.com/library/content/documentation/PassKit/Reference/PassKit_WebService/WebService.html
@@ -198,10 +256,20 @@ public:
      */
     [[nodiscard]] int auxiliaryFieldsRowCount() const;
 
+    /*!
+     */
     [[nodiscard]] QList<Field> auxiliaryFields() const;
+    /*!
+     */
     [[nodiscard]] QList<Field> backFields() const;
+    /*!
+     */
     [[nodiscard]] QList<Field> headerFields() const;
+    /*!
+     */
     [[nodiscard]] QList<Field> primaryFields() const;
+    /*!
+     */
     [[nodiscard]] QList<Field> secondaryFields() const;
 
     /*! Returns only those auxiliary fields in \p row.
@@ -236,7 +304,11 @@ public:
      * \since 26.08
      */
     Q_INVOKABLE [[nodiscard]] QJsonValue rawValue(const QString &key) const;
+    /*!
+     */
     [[nodiscard]] QJsonValue rawValue(QStringView key) const;
+    /*!
+     */
     [[nodiscard]] QJsonValue rawValue(QLatin1StringView key) const;
 
     /*! Create a appropriate sub-class based on the pkpass file type. */
@@ -257,7 +329,11 @@ protected:
     friend class Field;
     friend class PassPrivate;
     friend class Seat;
+    /*!
+     */
     explicit Pass(Type passType, QObject *parent = nullptr);
+    /*!
+     */
     std::unique_ptr<PassPrivate> d;
     ///@endcond
 

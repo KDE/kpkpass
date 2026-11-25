@@ -7,3 +7,9 @@
 
     \brief PkPass provides PkPass file support.
 */
+
+/*!
+    \namespace KPkPass
+    \inmodule KPkPass
+    \brief The KPkPass namespace contains the classes of the KPkPass module.
+*/

@@ -31,8 +31,14 @@ class PassesPrivate;
 class KPKPASS_EXPORT Passes
 {
 public:
+    /*!
+     */
     Passes(Passes &&) noexcept;
+    /*!
+     */
     ~Passes();
+    /*!
+     */
     Passes &operator=(Passes &&) noexcept;
 
     /*! Lists the names of all contained passes. */
