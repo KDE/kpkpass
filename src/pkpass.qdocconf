@@ -7,7 +7,6 @@ description = PkPass provides PkPass file support.
 
 documentationinheaders = true
 
-headerdirs += .
 sourcedirs += .
 
 excludedirs += \
