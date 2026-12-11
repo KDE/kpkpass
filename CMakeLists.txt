@@ -21,6 +21,7 @@ set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
 
 include(KDECompilerSettings NO_POLICY_SCOPE)
 include(KDEInstallDirs)
+include(KDECMakeSettings)
 include(ECMAddTests)
 include(ECMGenerateHeaders)
 include(ECMQtDeclareLoggingCategory)
@@ -29,6 +30,8 @@ include(ECMFeatureSummary)
 include(ECMSetupVersion)
 include(ECMQmlModule)
 include(ECMGenerateQDoc)
+include(ECMGenerateExportHeader)
+
 file(
     GLOB_RECURSE ALL_CLANG_FORMAT_SOURCE_FILES
     src/*.cpp
@@ -94,8 +97,6 @@ if(GIT_SOURCE_TARBALL)
         endif()
     endif()
 endif()
-include(KDECMakeSettings)
-include(ECMGenerateExportHeader)
 
 include(ECMCheckOutboundLicense)
 file(
